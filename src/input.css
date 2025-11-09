@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+* {
+  scroll-behavior: smooth;
+}
+
 @theme {
     --color-primary:#264653 ;
     --color-yellow:#e9c46a;
